@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Form</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- Your JS -->
+    <script src="form.js" defer></script>
+</head>
+
+<body>
+<h1>Order Form</h1>
+
+<form id="orderForm">
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label>Username:
+            <input type="text" id="username">
+        </label><span class="error" id="userError"></span><br><br>
+
+        <label>Name:
+            <input type="text" id="name">
+        </label><span class="error" id="nameError"></span><br><br>
+
+        <label>Email:
+            <input type="text" id="email">
+        </label><span class="error" id="emailError"></span><br><br>
+
+        <label>Address:
+            <input type="text" id="address">
+        </label><span class="error" id="addressError"></span><br><br>
+
+        <label>City:
+            <input type="text" id="city">
+        </label><span class="error" id="cityError"></span><br><br>
+
+        <label>State:
+            <select id="state">
+                <option value="">Select…</option>
+                <option>TX</option>
+                <option>CA</option>
+                <option>NY</option>
+                <option>FL</option>
+                <option>AL</option>
+            </select>
+        </label><span class="error" id="stateError"></span><br><br>
+
+        <label>Zip:
+            <input type="text" id="zip">
+        </label><span class="error" id="zipError"></span>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Shipping Information</legend>
+
+        <label><input type="checkbox" id="copyAddress"> Copy billing address</label><br><br>
+
+        <label>Address:
+            <input type="text" id="shipAddress">
+        </label><span class="error" id="shipAddressError"></span><br><br>
+
+        <label>City:
+            <input type="text" id="shipCity">
+        </label><span class="error" id="shipCityError"></span><br><br>
+
+        <label>State:
+            <select id="shipState">
+                <option value="">Select…</option>
+                <option>TX</option>
+                <option>CA</option>
+                <option>NY</option>
+                <option>FL</option>
+                <option>AL</option>
+            </select>
+        </label><span class="error" id="shipStateError"></span><br><br>
+
+        <label>Zip:
+            <input type="text" id="shipZip">
+        </label><span class="error" id="shipZipError"></span>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Order</legend>
+
+        <table>
+            <tr>
+                <th>Item</th><th>Price</th><th>Qty</th><th>Total</th>
+            </tr>
+
+            <tr>
+                <td>Item A</td>
+                <td id="price1">10</td>
+                <td><input type="text" class="qty" id="qty1"></td>
+                <td id="total1">0</td>
+            </tr>
+
+            <tr>
+                <td>Item B</td>
+                <td id="price2">25</td>
+                <td><input type="text" class="qty" id="qty2"></td>
+                <td id="total2">0</td>
+            </tr>
+
+            <tr>
+                <td>Item C</td>
+                <td id="price3">5</td>
+                <td><input type="text" class="qty" id="qty3"></td>
+                <td id="total3">0</td>
+            </tr>
+        </table>
+
+        <br>
+        Subtotal: <span id="subtotal">0</span><br>
+        Tax: <span id="tax">0</span><br>
+        Shipping: <span id="shipping">0</span><br>
+        <strong>Grand Total: <span id="grandTotal">0</span></strong>
+    </fieldset>
+
+    <br>
+    <button type="submit">Submit Order</button>
+</form>
+
+</body>
+</html>
